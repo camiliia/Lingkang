@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">
+  <Relationship Id="rId3" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/webSettings" Target="webSettings.xml" />
+  <Relationship Id="rId2" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/settings" Target="settings.xml" />
+  <Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles" Target="styles.xml" />
+  <Relationship Id="rId5" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/theme" Target="theme/theme1.xml" />
+  <Relationship Id="rId4" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/fontTable" Target="fontTable.xml" />
+  <Relationship Id="rIdAi1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="media/evidence1.png" />
+  <Relationship Id="rIdAi2" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="media/evidence2.png" />
+  <Relationship Id="rIdAi3" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="media/evidence3.png" />
+  <Relationship Id="rIdAi4" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="media/evidence4.png" />
+  <Relationship Id="rIdAi5" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="media/evidence5.png" />
+</Relationships>
